@@ -10,7 +10,10 @@
             // We use generics for type safty, code reuse, and better performance since we avoid casting and boxing / unboxing
             #endregion
 
-
+            #region Q03
+            // What are multiple type parameters?
+            // Multiple type parameters let generic class work with more than one type at the same time 
+            #endregion
         }
     }
 }
