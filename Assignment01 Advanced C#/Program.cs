@@ -86,6 +86,43 @@
              * } 
              */
             #endregion
+
+            #region Q10
+            // What is the interface constraint? Write an example
+            // The interface constraint, where T : IPrintable, requires the type argument to implement the specified interface, so we can call its members on T
+            // Example:
+            /*
+             * public interface IPrintable
+             * {
+             *    void Print();
+             * }
+             * public class Person : IPrintable
+             * {
+             *    public string Name { get; set; }
+             *    
+             *    public void Print()
+             *    {
+             *        Console.WriteLine($"Person: {Name}");
+             *    }
+             * }
+             * public class Car
+             * {
+             *   public string Model { get; set; }
+             * }
+             * public class Printer<T> where T : IPrintable
+             * {
+             *   public void PrintItem(T item)
+             *   {
+             *      item.Print();
+             *   }
+             * }
+             * ==> In Main :
+             *   Printer<Person> p = new Printer<Person>();
+             *    p.PrintItem(new Person { Name = "Ahmed" }); ==>  Person: Ahmed
+             *    
+             *    Printer<Car> c = new Printer<Car>(); ==> Compile time error
+             */
+            #endregion
         }
     }
 }
