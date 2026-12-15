@@ -19,6 +19,12 @@
             // What is a generic method? 
             // A generic method is a method with its own type so it can work with any type like Swap<T> which swaps values of the same type
             #endregion
+
+            #region Q06
+            // What is a generic interface?
+            // A generic interface is an interface with a type parameter, like IRepository<T>
+            // It defines a contract that can work with any type and the implementation class specifies the actual type
+            #endregion
         }
     }
 }
