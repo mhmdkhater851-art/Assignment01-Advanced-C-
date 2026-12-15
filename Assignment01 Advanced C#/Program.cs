@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region Q01
+            // What is a generic class? Why use generics?
+            // A generic class is a clss defined with a type parameter like ==> Box<T> so the actual type is specified when you create the object
+            // We use generics for type safty, code reuse, and better performance since we avoid casting and boxing / unboxing
+            #endregion
         }
     }
 }
