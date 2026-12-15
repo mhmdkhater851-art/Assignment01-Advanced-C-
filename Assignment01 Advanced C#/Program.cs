@@ -67,6 +67,25 @@
              *   
              */
             #endregion
+
+            #region Q09
+            // What is the 'new()' constraint? Write an example.
+            // The new() constraint requires the type argument to have a public parameterless constructor, so we can create instances of T inside the generic class.
+            // Example:
+            /*
+             * public class Person
+             * {
+             *    public string Name { get; set; }
+             * }
+             * public class Factory<T> where T : new()
+             * {
+             *    public T Create()
+             *    {
+             *        return new T();
+             *    }
+             * } 
+             */
+            #endregion
         }
     }
 }
