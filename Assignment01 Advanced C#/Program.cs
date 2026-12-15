@@ -123,6 +123,41 @@
              *    Printer<Car> c = new Printer<Car>(); ==> Compile time error
              */
             #endregion
+
+            #region Q11
+            // What is the base class constraint? Write an example.
+            // The base class constraint, where T : Person, requires the type argument to be Person or a class derived from it, so we can access Person's members on T
+            /*
+             * public class Person
+             * {
+             *    public string Name { get; set; }
+             * }
+             * public class Student : Person
+             * {
+             *    public int Grade { get; set; }
+             * }
+             * public class Car
+             * {
+             *    public string Model { get; set; }
+             * }
+             * public class Printer<T> where T : Person
+             * {
+             *    public void ShowName(T item)
+             *    {
+             *       Console.WriteLine(item.Name);
+             *    }
+             * }
+             * 
+             * ==> In Main:
+             * Printer<Person> p1 = new Printer<Person>();
+             * p1.ShowName(new Person { Name = "Ahmed" }); ==> output : Ahmed  
+             * Printer<Student> p2 = new Printer<Student>();
+             * p2.ShowName(new Student { Name = "Mohamed", Grade = 90 }); ==> Output: Mohamed
+             * 
+             * Printer<Car> p3 = new Printer<Car>(); ==> Invalid
+             * 
+             */
+            #endregion
         }
     }
 }
