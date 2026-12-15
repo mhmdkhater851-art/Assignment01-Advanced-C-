@@ -14,6 +14,11 @@
             // What are multiple type parameters?
             // Multiple type parameters let generic class work with more than one type at the same time 
             #endregion
+
+            #region Q04
+            // What is a generic method? 
+            // A generic method is a method with its own type so it can work with any type like Swap<T> which swaps values of the same type
+            #endregion
         }
     }
 }

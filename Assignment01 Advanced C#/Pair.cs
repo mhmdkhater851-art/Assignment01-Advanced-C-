@@ -14,5 +14,12 @@ namespace Assignment01_Advanced_C_
             Key = key;
             Value = value;
         }
+
+        public static void Swap<T>(ref T a, ref T b)
+        {
+            T temp = a;
+            a = b;
+            b = temp;
+        }
     }
 }
