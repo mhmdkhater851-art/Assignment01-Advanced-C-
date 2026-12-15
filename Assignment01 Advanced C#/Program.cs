@@ -25,6 +25,22 @@
             // A generic interface is an interface with a type parameter, like IRepository<T>
             // It defines a contract that can work with any type and the implementation class specifies the actual type
             #endregion
+
+            #region Q07
+            // What is the 'struct' constraint? Write an example.
+            // The struct constraint where T : struct, restricts the type parameter to non-nullable value types such as int, double, and custom structs.
+            // Example :
+            /*
+             * public class Box<T> where T : struct
+             * {
+             *    public T Value { get; set; }
+             *    public Box(T value)
+             *    {
+             *       Value = value;
+             *    }
+             *  }  
+             */
+            #endregion
         }
     }
 }
