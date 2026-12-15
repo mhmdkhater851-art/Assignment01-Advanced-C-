@@ -158,6 +158,39 @@
              * 
              */
             #endregion
+
+            #region Q12
+            // How do you apply multiple constraints? Write an example.
+            // Multiple constraints are applied by listing them after the where keyword, separated by commas, and the type argument must satisfy all of them.
+            /*
+             * public interface IPrintable
+             * {
+             *   void Print();
+             * }
+             * public class Person : IPrintable
+             * {
+             *    public string Name { get; set; } = "Unknown";
+             *    
+             *     public void Print()
+             *     {
+             *        Console.WriteLine($"Person: {Name}");
+             *     }
+             * }
+             * public class Manager<T> where T : class, IPrintable, new()
+             * {
+             *    public T CreateAndPrint()
+             *    {
+             *     T item = new T();
+             *     item.Print();
+             *     return item;
+             *    }
+             * }
+             * 
+             * ==> In Main :
+             * Manager<Person> m = new Manager<Person>();
+             * m.CreateAndPrint(); ==> Output: Person: Unknown
+             */
+            #endregion
         }
     }
 }
