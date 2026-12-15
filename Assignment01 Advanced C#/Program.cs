@@ -196,6 +196,28 @@
             // What does the 'default' keyword do in generics?
             // The default keyword returns the default value of type T: null for reference types, and zero (or false) for value types
             #endregion
+
+            #region Q14
+            // Write a SafeList<T> that returns default when the index is  invalid
+
+            T SafeGet<T>(List<T> list, int index)
+            {
+                if (index < 0 || index >= list.Count)
+                    return default(T);
+
+                return list[index];
+            }
+
+            List<int> numbers = new List<int> { 10, 20 };
+            Console.WriteLine(SafeGet(numbers, 1));    // Output: 20
+            Console.WriteLine(SafeGet(numbers, 5));    // Output: 0
+            Console.WriteLine(SafeGet(numbers, -1));   // Output: 0
+
+            List<string> names = new List<string> { "Ahmed" };
+            Console.WriteLine(SafeGet(names, 0));          // Output: Ahmed
+            Console.WriteLine(SafeGet(names, 3) == null);  // Output: True
+
+            #endregion
         }
     }
 }
