@@ -41,6 +41,32 @@
              *  }  
              */
             #endregion
+
+            #region Q08
+            // What is the 'class' constraint? Write an example
+            // The class constraint, where T : class, restricts the type parameter to reference types, so it can be assigned null
+            // Example :
+            /*
+             *   public class Student
+             *   {
+             *     public string Name { get; set; }
+             *   }
+             *   public class Holder<T> where T : class
+             *   {
+             *       public T Item { get; set; }
+             *       
+             *       public void Clear()
+             *       {
+             *           Item = null;
+             *       }
+             *       public bool IsEmpty()
+             *       {
+             *            return Item == null;
+             *       }
+             *   }
+             *   
+             */
+            #endregion
         }
     }
 }
