@@ -191,6 +191,11 @@
              * m.CreateAndPrint(); ==> Output: Person: Unknown
              */
             #endregion
+
+            #region Q13
+            // What does the 'default' keyword do in generics?
+            // The default keyword returns the default value of type T: null for reference types, and zero (or false) for value types
+            #endregion
         }
     }
 }
